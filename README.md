@@ -48,12 +48,12 @@ Total: **85,919** lines of code across **303** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 8 | 4 | 1 | 1 | 7 |
-| last60d | 2026-10-02 | 1 | 14 | 6 | 1 | 2 | 18 |
-| 90d | 2026-09-02 | 1 | 18 | 6 | 1 | 2 | 26 |
-| last180d | 2026-06-04 | 4 | 31 | 7 | 5 | 2 | 46 |
-| 360d | 2025-12-06 | 7 | 53 | 8 | 8 | 5 | 74 |
-| last720d | 2024-12-11 | 12 | 86 | 9 | 26 | 13 | 119 |
+| 30d | 2026-11-02 | 1 | 8 | 4 | 1 | 1 | 7 |
+| last60d | 2026-10-03 | 1 | 14 | 6 | 1 | 2 | 18 |
+| 90d | 2026-09-03 | 1 | 18 | 6 | 1 | 2 | 26 |
+| last180d | 2026-06-05 | 4 | 31 | 7 | 5 | 2 | 46 |
+| 360d | 2025-12-07 | 7 | 53 | 8 | 8 | 5 | 74 |
+| last720d | 2024-12-12 | 12 | 86 | 9 | 26 | 13 | 119 |
 
 ## Release assets
 
@@ -64,7 +64,7 @@ Total: **85,919** lines of code across **303** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **325** distros on [repology.org](https://repology.org/project/p11-kit). **69** are ✅ on the latest upstream release, **197** are ⚠️ on an older version.
+Reported by **329** distros on [repology.org](https://repology.org/project/p11-kit). **73** are ✅ on the latest upstream release, **197** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -90,4 +90,4 @@ Install metadata for p11-kit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T15:58:59Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:24:31Z._
