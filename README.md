@@ -48,12 +48,12 @@ Total: **85,919** lines of code across **303** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 8 | 4 | 1 | 1 | 7 |
-| last60d | 2026-10-03 | 1 | 14 | 6 | 1 | 2 | 18 |
-| 90d | 2026-09-03 | 1 | 18 | 6 | 1 | 2 | 26 |
-| last180d | 2026-06-05 | 4 | 31 | 7 | 5 | 2 | 46 |
-| 360d | 2025-12-07 | 7 | 53 | 8 | 8 | 5 | 74 |
-| last720d | 2024-12-12 | 12 | 86 | 9 | 26 | 13 | 119 |
+| 30d | 2026-11-04 | 1 | 6 | 4 | 1 | 1 | 7 |
+| last60d | 2026-10-05 | 1 | 14 | 6 | 1 | 2 | 18 |
+| 90d | 2026-09-05 | 1 | 18 | 6 | 1 | 2 | 26 |
+| last180d | 2026-06-07 | 4 | 31 | 7 | 5 | 2 | 46 |
+| 360d | 2025-12-09 | 7 | 53 | 8 | 8 | 5 | 74 |
+| last720d | 2024-12-14 | 12 | 86 | 9 | 26 | 13 | 119 |
 
 ## Release assets
 
@@ -61,25 +61,6 @@ Total: **85,919** lines of code across **303** files in the top 5 languages.
 |-------|-----:|--------|
 | [p11-kit-0.26.6.tar.xz](https://github.com/p11-glue/p11-kit/releases/download/0.26.6/p11-kit-0.26.6.tar.xz) | 1.1 MiB | `other` |
 | [p11-kit-0.26.6.tar.xz.sig](https://github.com/p11-glue/p11-kit/releases/download/0.26.6/p11-kit-0.26.6.tar.xz.sig) | 119 B | `other` |
-
-## Distribution status
-
-Reported by **329** distros on [repology.org](https://repology.org/project/p11-kit). **73** are ✅ on the latest upstream release, **197** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.26.6` | ✅ latest |
-| Debian 14 | `0.26.6` | ✅ latest |
-| Debian 13 | `0.25.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.26.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.25.3` | ⚠️ outdated |
-| Arch | `0.26.6` | ✅ latest |
-| Homebrew | `0.26.6` | ✅ latest |
-| Fedora rawhide | `0.26.6` | ✅ latest |
-| Nix unstable | `0.26.5` | ⚠️ outdated |
-| Void | `0.26.4` | ⚠️ outdated |
-| Alpine edge | `0.26.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.26.5` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -90,4 +71,4 @@ Install metadata for p11-kit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:24:31Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T00:56:26Z._
