@@ -14,11 +14,11 @@ x install p11-kit
 
 ## Code insight
 
-Total: **85,919** lines of code across **303** files in the top 5 languages.
+Total: **85,920** lines of code across **303** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 69,107 | 10,823 | 14,923 | 184 |
+| C | 69,108 | 10,823 | 14,923 | 184 |
 | CHeader | 8,597 | 2,832 | 1,949 | 72 |
 | Sh | 2,351 | 156 | 416 | 26 |
 | Xml | 2,088 | 0 | 243 | 11 |
@@ -33,7 +33,7 @@ Total: **85,919** lines of code across **303** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.26.6` (2026-11-12)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-08
 - **Assets in release**: 2
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **85,919** lines of code across **303** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 497 · **Open PRs**: 13 · **Closed issues**: 188 · **Open issues**: 59 · **Commits**: 1583
+- **Releases**: 42 · **Merged PRs**: 497 · **Open PRs**: 12 · **Closed issues**: 189 · **Open issues**: 58 · **Commits**: 1584
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 5 | 4 | 1 | 1 | 0 |
-| last60d | 2026-10-07 | 1 | 14 | 6 | 1 | 2 | 0 |
-| 90d | 2026-09-07 | 1 | 18 | 6 | 1 | 2 | 0 |
-| last180d | 2026-06-09 | 4 | 30 | 7 | 5 | 2 | 0 |
-| 360d | 2025-12-11 | 7 | 53 | 8 | 8 | 5 | 0 |
-| last720d | 2024-12-16 | 12 | 86 | 9 | 26 | 13 | 119 |
+| 30d | 2026-11-08 | 1 | 5 | 3 | 2 | 0 | 4 |
+| last60d | 2026-10-09 | 1 | 14 | 4 | 2 | 1 | 18 |
+| 90d | 2026-09-09 | 1 | 17 | 5 | 2 | 1 | 23 |
+| last180d | 2026-06-11 | 4 | 30 | 6 | 6 | 1 | 42 |
+| 360d | 2025-12-13 | 7 | 53 | 7 | 9 | 4 | 74 |
+| last720d | 2024-12-18 | 12 | 86 | 8 | 27 | 12 | 120 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for p11-kit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:13:44Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:16:18Z._
