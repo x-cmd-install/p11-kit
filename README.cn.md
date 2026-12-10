@@ -38,7 +38,7 @@ x install p11-kit
 
 ## 流行度
 
-- **Star**: 207 · **Fork**: 120 · **开放 issue**: 247 · **贡献者**: 96
+- **Star**: 208 · **Fork**: 120 · **开放 issue**: 247 · **贡献者**: 96
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install p11-kit
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 4 | 3 | 2 | 0 | 4 |
-| last60d | 2026-10-10 | 1 | 14 | 4 | 2 | 1 | 18 |
-| 90d | 2026-09-10 | 1 | 17 | 5 | 2 | 1 | 23 |
-| last180d | 2026-06-12 | 4 | 28 | 6 | 6 | 1 | 42 |
-| 360d | 2025-12-14 | 7 | 53 | 7 | 9 | 4 | 74 |
-| last720d | 2024-12-19 | 12 | 86 | 8 | 27 | 12 | 120 |
+| 30d | 2026-11-10 | 1 | 4 | 3 | 2 | 0 | 4 |
+| last60d | 2026-10-11 | 1 | 13 | 4 | 2 | 1 | 18 |
+| 90d | 2026-09-11 | 1 | 17 | 5 | 2 | 1 | 23 |
+| last180d | 2026-06-13 | 4 | 28 | 6 | 6 | 1 | 42 |
+| 360d | 2025-12-15 | 7 | 53 | 7 | 9 | 4 | 74 |
+| last720d | 2024-12-20 | 12 | 86 | 8 | 27 | 12 | 120 |
 
 ## Release 资产
 
@@ -61,6 +61,25 @@ x install p11-kit
 |------|-----:|----------|
 | [p11-kit-0.26.6.tar.xz](https://github.com/p11-glue/p11-kit/releases/download/0.26.6/p11-kit-0.26.6.tar.xz) | 1.1 MiB | `other` |
 | [p11-kit-0.26.6.tar.xz.sig](https://github.com/p11-glue/p11-kit/releases/download/0.26.6/p11-kit-0.26.6.tar.xz.sig) | 119 B | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/p11-kit) 上共有 **333** 个发行版报告此项目。**77** 个 ✅ 已是最新上游版本，**199** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.26.6` | ✅ latest |
+| Debian 14 | `0.26.6` | ✅ latest |
+| Debian 13 | `0.25.5` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.26.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.25.3` | ⚠️ outdated |
+| Arch | `0.26.6` | ✅ latest |
+| Homebrew | `0.26.6` | ✅ latest |
+| Fedora rawhide | `0.26.6` | ✅ latest |
+| Nix unstable | `0.26.5` | ⚠️ outdated |
+| Void | `0.26.6` | ✅ latest |
+| Alpine edge | `0.26.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.26.5` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -71,4 +90,4 @@ p11-kit 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T11:23:07Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T14:15:55Z._
