@@ -1,48 +1,34 @@
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: p11_kit
-  binname: p11_kit
-  visiblename: p11_kit
-  version: 0.23.21
+- repo: homebrew
+  srcname: p11-kit
+  visiblename: p11-kit
+  version: 0.26.6
   origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: p11_kit
-  binname: p11_kit
-  visiblename: p11_kit
-  version: 0.23.2
+  status: newest
+  summary: Library to load and enumerate PKCS#11 modules
+- repo: homebrew
+  srcname: p11-kit
+  visiblename: p11-kit
+  version: HEAD
   origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_32
-  srcname: p11_kit
-  binname: p11_kit
-  visiblename: p11_kit
-  version: 0.23.2
-  origversion: null
-  status: legacy
-  vulnerable: true
+  status: rolling
+  summary: Library to load and enumerate PKCS#11 modules
 - repo: hpux_11_31
   subrepo: ia64_64
   srcname: p11_kit
   binname: p11_kit
   visiblename: p11_kit
-  version: 0.23.21
+  version: 0.26.5
   origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: p11_kit
-  binname: p11_kit
-  visiblename: p11_kit
-  version: 0.23.2
+  status: outdated
+- repo: aerynos
+  srcname: p11-kit
+  visiblename: p11-kit
+  version: 0.26.6
   origversion: null
-  status: legacy
-  vulnerable: true
+  status: newest
+  summary: Loads and enumerates PKCS#11 modules
+  licenses:
+    - GPL-2.0-or-later
 - repo: aixtoolbox
   srcname: p11-kit
   visiblename: p11-kit
@@ -76,22 +62,6 @@
     - BSD-3-Clause
   categories:
     - Unspecified
-- repo: aerynos
-  srcname: p11-kit
-  visiblename: p11-kit
-  version: 0.26.6
-  origversion: null
-  status: newest
-  summary: Loads and enumerates PKCS#11 modules
-  licenses:
-    - GPL-2.0-or-later
-- repo: aix_osp
-  srcname: p11-kit
-  visiblename: p11-kit
-  version: "0.11"
-  origversion: 0.11-1
-  status: legacy
-  vulnerable: true
 - repo: alpine_3_21
   subrepo: main
   srcname: p11-kit
@@ -647,12 +617,12 @@
 - repo: arch
   subrepo: core
   srcname: p11-kit
-  binname: p11-kit-docs
-  visiblename: p11-kit-docs
+  binname: p11-kit
+  visiblename: p11-kit
   version: 0.26.6
   origversion: 0.26.6-1
   status: newest
-  summary: Loads and enumerates PKCS#11 modules (documentation)
+  summary: Loads and enumerates PKCS#11 modules
   licenses:
     - BSD-3-Clause
 - repo: arch
@@ -669,48 +639,12 @@
 - repo: arch
   subrepo: core
   srcname: p11-kit
-  binname: p11-kit
-  visiblename: p11-kit
+  binname: p11-kit-docs
+  visiblename: p11-kit-docs
   version: 0.26.6
   origversion: 0.26.6-1
   status: newest
-  summary: Loads and enumerates PKCS#11 modules
-  licenses:
-    - BSD-3-Clause
-- repo: aur
-  srcname: p11-kit-git
-  binname: p11-kit-git
-  visiblename: p11-kit-git
-  version: 0.25.0
-  origversion: 0.25.0+1+g76be1cf-1
-  status: rolling
-  summary: Loads and enumerates PKCS#11 modules
-  maintainers:
-    - tallero@aur
-  licenses:
-    - BSD
-- repo: aur
-  srcname: p11-kit-git
-  binname: libp11-kit-git
-  visiblename: libp11-kit-git
-  version: 0.25.0
-  origversion: 0.25.0+1+g76be1cf-1
-  status: rolling
-  summary: Loads and enumerates PKCS#11 modules (library)
-  maintainers:
-    - tallero@aur
-  licenses:
-    - BSD
-- repo: aur
-  srcname: mingw-w64-p11-kit
-  binname: mingw-w64-p11-kit
-  visiblename: mingw-w64-p11-kit
-  version: 0.26.2
-  origversion: 0.26.2-1
-  status: outdated
-  summary: Provides a way to load and enumerate PKCS#11 modules (mingw-w64)
-  maintainers:
-    - pingplug@aur
+  summary: Loads and enumerates PKCS#11 modules (documentation)
   licenses:
     - BSD-3-Clause
 - repo: aur
@@ -773,6 +707,42 @@
     - hipersayan_x@aur
   licenses:
     - BSD
+- repo: aur
+  srcname: p11-kit-git
+  binname: p11-kit-git
+  visiblename: p11-kit-git
+  version: 0.25.0
+  origversion: 0.25.0+1+g76be1cf-1
+  status: rolling
+  summary: Loads and enumerates PKCS#11 modules
+  maintainers:
+    - tallero@aur
+  licenses:
+    - BSD
+- repo: aur
+  srcname: p11-kit-git
+  binname: libp11-kit-git
+  visiblename: libp11-kit-git
+  version: 0.25.0
+  origversion: 0.25.0+1+g76be1cf-1
+  status: rolling
+  summary: Loads and enumerates PKCS#11 modules (library)
+  maintainers:
+    - tallero@aur
+  licenses:
+    - BSD
+- repo: aur
+  srcname: mingw-w64-p11-kit
+  binname: mingw-w64-p11-kit
+  visiblename: mingw-w64-p11-kit
+  version: 0.26.2
+  origversion: 0.26.2-1
+  status: outdated
+  summary: Provides a way to load and enumerate PKCS#11 modules (mingw-w64)
+  maintainers:
+    - pingplug@aur
+  licenses:
+    - BSD-3-Clause
 - repo: artix
   subrepo: system
   srcname: p11-kit
@@ -873,14 +843,14 @@
   categories:
     - Unspecified
 - repo: manjaro_unstable
-  subrepo: multilib
-  srcname: lib32-p11-kit
-  binname: lib32-p11-kit
-  visiblename: lib32-p11-kit
+  subrepo: core
+  srcname: p11-kit
+  binname: p11-kit
+  visiblename: p11-kit
   version: 0.26.6
   origversion: 0.26.6-1
   status: newest
-  summary: Loads and enumerates PKCS#11 modules (32-bit library)
+  summary: Loads and enumerates PKCS#11 modules
   licenses:
     - BSD-3-Clause
 - repo: centos_stream_10
@@ -1143,23 +1113,23 @@
 - repo: manjaro_unstable
   subrepo: core
   srcname: p11-kit
-  binname: p11-kit
-  visiblename: p11-kit
-  version: 0.26.6
-  origversion: 0.26.6-1
-  status: newest
-  summary: Loads and enumerates PKCS#11 modules
-  licenses:
-    - BSD-3-Clause
-- repo: manjaro_unstable
-  subrepo: core
-  srcname: p11-kit
   binname: p11-kit-docs
   visiblename: p11-kit-docs
   version: 0.26.6
   origversion: 0.26.6-1
   status: newest
   summary: Loads and enumerates PKCS#11 modules (documentation)
+  licenses:
+    - BSD-3-Clause
+- repo: manjaro_unstable
+  subrepo: core
+  srcname: p11-kit
+  binname: libp11-kit
+  visiblename: libp11-kit
+  version: 0.26.6
+  origversion: 0.26.6-1
+  status: newest
+  summary: Loads and enumerates PKCS#11 modules (library)
   licenses:
     - BSD-3-Clause
 - repo: debian_14
@@ -1273,38 +1243,16 @@
   categories:
     - Unspecified
 - repo: manjaro_unstable
-  subrepo: core
-  srcname: p11-kit
-  binname: libp11-kit
-  visiblename: libp11-kit
+  subrepo: multilib
+  srcname: lib32-p11-kit
+  binname: lib32-p11-kit
+  visiblename: lib32-p11-kit
   version: 0.26.6
   origversion: 0.26.6-1
   status: newest
-  summary: Loads and enumerates PKCS#11 modules (library)
+  summary: Loads and enumerates PKCS#11 modules (32-bit library)
   licenses:
     - BSD-3-Clause
-- repo: fedora_44
-  subrepo: release
-  srcname: p11-kit
-  binnames:
-    - p11-kit
-    - p11-kit-client
-    - p11-kit-devel
-    - p11-kit-trust
-    - p11-kit-server
-    - mingw32-p11-kit
-    - mingw64-p11-kit
-    - mingw32-p11-kit-debuginfo
-    - mingw64-p11-kit-debuginfo
-  visiblename: p11-kit
-  version: 0.26.2
-  origversion: 0.26.2-1.fc44
-  status: legacy
-  summary: Library for loading and sharing PKCS#11 modules
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
 - repo: fedora_44
   subrepo: updates
   srcname: p11-kit
@@ -1322,6 +1270,28 @@
   version: 0.26.6
   origversion: 0.26.6-1.fc44
   status: newest
+  summary: Library for loading and sharing PKCS#11 modules
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: release
+  srcname: p11-kit
+  binnames:
+    - p11-kit
+    - p11-kit-client
+    - p11-kit-devel
+    - p11-kit-trust
+    - p11-kit-server
+    - mingw32-p11-kit
+    - mingw64-p11-kit
+    - mingw32-p11-kit-debuginfo
+    - mingw64-p11-kit-debuginfo
+  visiblename: p11-kit
+  version: 0.26.2
+  origversion: 0.26.2-1.fc44
+  status: legacy
   summary: Library for loading and sharing PKCS#11 modules
   licenses:
     - BSD-3-Clause
@@ -1451,28 +1421,6 @@
   origversion: null
   status: outdated
   summary: PKCS#11 library
-- repo: homebrew
-  srcname: p11-kit
-  visiblename: p11-kit
-  version: 0.26.6
-  origversion: null
-  status: newest
-  summary: Library to load and enumerate PKCS#11 modules
-- repo: homebrew
-  srcname: p11-kit
-  visiblename: p11-kit
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Library to load and enumerate PKCS#11 modules
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: p11_kit
-  binname: p11_kit
-  visiblename: p11_kit
-  version: 0.26.5
-  origversion: null
-  status: outdated
 - repo: kali_rolling
   subrepo: main
   srcname: p11-kit
@@ -1577,17 +1525,6 @@
   categories:
     - System/Libraries
 - repo: manjaro_stable
-  subrepo: multilib
-  srcname: lib32-p11-kit
-  binname: lib32-p11-kit
-  visiblename: lib32-p11-kit
-  version: 0.26.6
-  origversion: 0.26.6-1
-  status: newest
-  summary: Loads and enumerates PKCS#11 modules (32-bit library)
-  licenses:
-    - BSD-3-Clause
-- repo: manjaro_stable
   subrepo: core
   srcname: p11-kit
   binname: libp11-kit
@@ -1618,6 +1555,17 @@
   origversion: 0.26.6-1
   status: newest
   summary: Loads and enumerates PKCS#11 modules (documentation)
+  licenses:
+    - BSD-3-Clause
+- repo: manjaro_stable
+  subrepo: multilib
+  srcname: lib32-p11-kit
+  binname: lib32-p11-kit
+  visiblename: lib32-p11-kit
+  version: 0.26.6
+  origversion: 0.26.6-1
+  status: newest
+  summary: Loads and enumerates PKCS#11 modules (32-bit library)
   licenses:
     - BSD-3-Clause
 - repo: manjaro_testing
@@ -1687,16 +1635,14 @@
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: p11-kit
-  binname: libp11-kit-devel
-  visiblename: libp11-kit-devel
+  binname: p11-kit
+  visiblename: p11-kit
   version: 0.26.6
   origversion: 0.26.6-1
   status: newest
-  summary: Libp11-kit headers and libraries
+  summary: Library to work with PKCS#11 modules
   licenses:
     - spdx:BSD-3-Clause
-  categories:
-    - development
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: p11-kit
@@ -1713,14 +1659,16 @@
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: p11-kit
-  binname: p11-kit
-  visiblename: p11-kit
+  binname: libp11-kit-devel
+  visiblename: libp11-kit-devel
   version: 0.26.6
   origversion: 0.26.6-1
   status: newest
-  summary: Library to work with PKCS#11 modules
+  summary: Libp11-kit headers and libraries
   licenses:
     - spdx:BSD-3-Clause
+  categories:
+    - development
 - repo: msys2_ucrt64
   srcname: mingw-w64-p11-kit
   binname: mingw-w64-ucrt-x86_64-p11-kit
@@ -2015,15 +1963,6 @@
   version: 0.26.6
   origversion: 0.26.6-1
   status: newest
-- repo: ptxdist
-  srcname: p11-kit
-  visiblename: p11-kit
-  version: 0.25.5
-  origversion: null
-  status: outdated
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
 - repo: raspbian_testing
   subrepo: main
   srcname: p11-kit
@@ -2088,42 +2027,6 @@
   licenses:
     - BSD-3-Clause
 - repo: slackware_15_0
-  subrepo: patches
-  binname: p11-kit
-  visiblename: p11-kit
-  version: 0.26.5
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackware_current
-  subrepo: slackware
-  binname: p11-kit
-  visiblename: p11-kit
-  version: 0.26.6
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackware64_15_0
-  subrepo: patches
-  binname: p11-kit
-  visiblename: p11-kit
-  version: 0.26.5
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: p11-kit
-  visiblename: p11-kit
-  version: 0.26.6
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackwarearm_15_0
   subrepo: patches
   binname: p11-kit
   visiblename: p11-kit
@@ -2416,100 +2319,51 @@
   summary: Provides a way to load and enumerate PKCS#11 modules.
   licenses:
     - BSD-3-Clause
-- repo: xrepo
-  srcname: p11-kit
-  visiblename: p11-kit
-  version: 0.25.5
-  origversion: null
-  status: legacy
-  summary: Provides a way to load and enumerate PKCS#11 modules.
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: BaseOS
-  srcname: p11-kit
-  visiblename: p11-kit
-  version: 0.23.22
-  origversion: 0.23.22-2.el8
-  status: outdated
-  summary: Library for loading and sharing PKCS#11 modules
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: adelie_current
-  subrepo: user
-  srcname: p11-kit
+- repo: slackware_current
+  subrepo: slackware
   binname: p11-kit
   visiblename: p11-kit
-  version: 0.23.20
-  origversion: 0.23.20-r0
-  status: outdated
-  summary: Library for loading and sharing PKCS#11 modules
+  version: 0.26.6
+  origversion: null
+  status: newest
   maintainers:
-    - fallback-mnt-adelie@repology
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: adelie_current
-  subrepo: user
-  srcname: p11-kit
-  binname: p11-kit-dbg
-  visiblename: p11-kit-dbg
-  version: 0.23.20
-  origversion: 0.23.20-r0
+    - volkerdi@slackware.com
+- repo: slackware64_15_0
+  subrepo: patches
+  binname: p11-kit
+  visiblename: p11-kit
+  version: 0.26.5
+  origversion: null
   status: outdated
-  summary: Library for loading and sharing PKCS#11 modules (debug symbols)
   maintainers:
-    - fallback-mnt-adelie@repology
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: adelie_current
-  subrepo: user
-  srcname: p11-kit
-  binname: p11-kit-dev
-  visiblename: p11-kit-dev
-  version: 0.23.20
-  origversion: 0.23.20-r0
+    - volkerdi@slackware.com
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: p11-kit
+  visiblename: p11-kit
+  version: 0.26.6
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackwarearm_15_0
+  subrepo: patches
+  binname: p11-kit
+  visiblename: p11-kit
+  version: 0.26.5
+  origversion: null
   status: outdated
-  summary: Library for loading and sharing PKCS#11 modules (development files)
   maintainers:
-    - fallback-mnt-adelie@repology
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: adelie_current
-  subrepo: user
-  srcname: p11-kit
-  binname: p11-kit-doc
-  visiblename: p11-kit-doc
-  version: 0.23.20
-  origversion: 0.23.20-r0
-  status: outdated
-  summary: Library for loading and sharing PKCS#11 modules (documentation)
+    - volkerdi@slackware.com
+- repo: slackware64_15_0
+  subrepo: slackware64
+  binname: p11-kit
+  visiblename: p11-kit
+  version: 0.24.1
+  origversion: null
+  status: legacy
   maintainers:
-    - fallback-mnt-adelie@repology
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: adelie_current
-  subrepo: user
-  srcname: p11-kit
-  binname: p11-kit-trust
-  visiblename: p11-kit-trust
-  version: 0.23.20
-  origversion: 0.23.20-r0
-  status: outdated
-  summary: System trust module from p11-kit
-  maintainers:
-    - fallback-mnt-adelie@repology
-  licenses:
-    - BSD-3-Clause
+    - volkerdi@slackware.com
   vulnerable: true
 - repo: aix_osp
   srcname: p11-kit
@@ -2567,215 +2421,117 @@
   origversion: 0.9-1
   status: legacy
   vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: p11-kit
+- repo: slackwarearm_15_0
+  subrepo: slackware
   binname: p11-kit
   visiblename: p11-kit
   version: 0.24.1
-  origversion: 0.24.1-r2
-  status: outdated
-  summary: Library for loading and sharing PKCS#11 modules
+  origversion: null
+  status: legacy
   maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - BSD-3-Clause
+    - volkerdi@slackware.com
   vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
+- repo: amazon_2
   srcname: p11-kit
-  binname: p11-kit-dev
-  visiblename: p11-kit-dev
-  version: 0.24.1
-  origversion: 0.24.1-r2
-  status: outdated
-  summary: Library for loading and sharing PKCS#11 modules (development files)
-  maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: p11-kit
-  binname: p11-kit-doc
-  visiblename: p11-kit-doc
-  version: 0.24.1
-  origversion: 0.24.1-r2
-  status: outdated
-  summary: Library for loading and sharing PKCS#11 modules (documentation)
-  maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: p11-kit
-  binname: p11-kit-server
-  visiblename: p11-kit-server
-  version: 0.24.1
-  origversion: 0.24.1-r2
-  status: outdated
-  summary: Server and client commands for p11-kit
-  maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: p11-kit
-  binname: p11-kit-trust
-  visiblename: p11-kit-trust
-  version: 0.24.1
-  origversion: 0.24.1-r2
-  status: outdated
-  summary: System trust module from p11-kit
-  maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: p11-kit
-  binname: p11-kit
   visiblename: p11-kit
-  version: 0.25.3
-  origversion: 0.25.3-r0
+  version: 0.23.22
+  origversion: 0.23.22-1.amzn2.0.2
   status: outdated
   summary: Library for loading and sharing PKCS#11 modules
-  maintainers:
-    - fabian@affolter-engineering.ch
   licenses:
-    - BSD-3-Clause
+    - BSD
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
+- repo: amazon_2
   srcname: p11-kit
-  binname: p11-kit-dev
-  visiblename: p11-kit-dev
-  version: 0.25.3
-  origversion: 0.25.3-r0
-  status: outdated
-  summary: Library for loading and sharing PKCS#11 modules (development files)
-  maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: p11-kit
-  binname: p11-kit-doc
-  visiblename: p11-kit-doc
-  version: 0.25.3
-  origversion: 0.25.3-r0
-  status: outdated
-  summary: Library for loading and sharing PKCS#11 modules (documentation)
-  maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: p11-kit
-  binname: p11-kit-server
-  visiblename: p11-kit-server
-  version: 0.25.3
-  origversion: 0.25.3-r0
-  status: outdated
-  summary: Server and client commands for p11-kit
-  maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: p11-kit
-  binname: p11-kit-trust
-  visiblename: p11-kit-trust
-  version: 0.25.3
-  origversion: 0.25.3-r0
-  status: outdated
-  summary: System trust module from p11-kit
-  maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: p11-kit
-  binname: p11-kit
   visiblename: p11-kit
-  version: 0.25.3
-  origversion: 0.25.3-r0
+  version: 0.23.5
+  origversion: 0.23.5-3.amzn2.0.2
+  status: legacy
+  summary: Library for loading and sharing PKCS#11 modules
+  licenses:
+    - BSD
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: p11-kit
+  visiblename: p11-kit
+  version: 0.23.5
+  origversion: 0.23.5-3.amzn2
+  status: legacy
+  summary: Library for loading and sharing PKCS#11 modules
+  licenses:
+    - BSD
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: p11_kit
+  binname: p11_kit
+  visiblename: p11_kit
+  version: 0.20.1
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: p11_kit
+  binname: p11_kit
+  visiblename: p11_kit
+  version: 0.23.21
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: p11_kit
+  binname: p11_kit
+  visiblename: p11_kit
+  version: 0.23.2
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_32
+  srcname: p11_kit
+  binname: p11_kit
+  visiblename: p11_kit
+  version: 0.23.2
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: p11_kit
+  binname: p11_kit
+  visiblename: p11_kit
+  version: 0.23.21
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: amazon_2
+  srcname: p11-kit
+  visiblename: p11-kit
+  version: 0.23.22
+  origversion: 0.23.22-1.amzn2.0.1
   status: outdated
   summary: Library for loading and sharing PKCS#11 modules
-  maintainers:
-    - fabian@affolter-engineering.ch
   licenses:
-    - BSD-3-Clause
+    - BSD
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: p11-kit
-  binname: p11-kit-dev
-  visiblename: p11-kit-dev
-  version: 0.25.3
-  origversion: 0.25.3-r0
-  status: outdated
-  summary: Library for loading and sharing PKCS#11 modules (development files)
-  maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: p11-kit
-  binname: p11-kit-doc
-  visiblename: p11-kit-doc
-  version: 0.25.3
-  origversion: 0.25.3-r0
-  status: outdated
-  summary: Library for loading and sharing PKCS#11 modules (documentation)
-  maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: p11-kit
-  binname: p11-kit-server
-  visiblename: p11-kit-server
-  version: 0.25.3
-  origversion: 0.25.3-r0
-  status: outdated
-  summary: Server and client commands for p11-kit
-  maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - BSD-3-Clause
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: p11-kit
-  binname: p11-kit-trust
-  visiblename: p11-kit-trust
-  version: 0.25.3
-  origversion: 0.25.3-r0
-  status: outdated
-  summary: System trust module from p11-kit
-  maintainers:
-    - fabian@affolter-engineering.ch
-  licenses:
-    - BSD-3-Clause
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: p11_kit
+  binname: p11_kit
+  visiblename: p11_kit
+  version: 0.23.2
+  origversion: null
+  status: legacy
   vulnerable: true
 - repo: crux_37
   subrepo: opt
@@ -2825,53 +2581,307 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: amazon_2
+- repo: adelie_current
+  subrepo: user
+  srcname: p11-kit
+  binname: p11-kit-dbg
+  visiblename: p11-kit-dbg
+  version: 0.23.20
+  origversion: 0.23.20-r0
+  status: outdated
+  summary: Library for loading and sharing PKCS#11 modules (debug symbols)
+  maintainers:
+    - fallback-mnt-adelie@repology
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: aix_osp
+  srcname: p11-kit
+  visiblename: p11-kit
+  version: "0.11"
+  origversion: 0.11-1
+  status: legacy
+  vulnerable: true
+- repo: adelie_current
+  subrepo: user
+  srcname: p11-kit
+  binname: p11-kit
+  visiblename: p11-kit
+  version: 0.23.20
+  origversion: 0.23.20-r0
+  status: outdated
+  summary: Library for loading and sharing PKCS#11 modules
+  maintainers:
+    - fallback-mnt-adelie@repology
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: adelie_current
+  subrepo: user
+  srcname: p11-kit
+  binname: p11-kit-dev
+  visiblename: p11-kit-dev
+  version: 0.23.20
+  origversion: 0.23.20-r0
+  status: outdated
+  summary: Library for loading and sharing PKCS#11 modules (development files)
+  maintainers:
+    - fallback-mnt-adelie@repology
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: adelie_current
+  subrepo: user
+  srcname: p11-kit
+  binname: p11-kit-doc
+  visiblename: p11-kit-doc
+  version: 0.23.20
+  origversion: 0.23.20-r0
+  status: outdated
+  summary: Library for loading and sharing PKCS#11 modules (documentation)
+  maintainers:
+    - fallback-mnt-adelie@repology
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: adelie_current
+  subrepo: user
+  srcname: p11-kit
+  binname: p11-kit-trust
+  visiblename: p11-kit-trust
+  version: 0.23.20
+  origversion: 0.23.20-r0
+  status: outdated
+  summary: System trust module from p11-kit
+  maintainers:
+    - fallback-mnt-adelie@repology
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
   srcname: p11-kit
   visiblename: p11-kit
   version: 0.23.22
-  origversion: 0.23.22-1.amzn2.0.1
+  origversion: 0.23.22-2.el8
   status: outdated
   summary: Library for loading and sharing PKCS#11 modules
+  maintainers:
+    - packager@almalinux.org
   licenses:
-    - BSD
+    - BSD-3-Clause
   categories:
     - Unspecified
   vulnerable: true
-- repo: amazon_2
+- repo: alpine_3_18
+  subrepo: main
   srcname: p11-kit
+  binname: p11-kit
   visiblename: p11-kit
-  version: 0.23.22
-  origversion: 0.23.22-1.amzn2.0.2
+  version: 0.24.1
+  origversion: 0.24.1-r2
   status: outdated
   summary: Library for loading and sharing PKCS#11 modules
+  maintainers:
+    - fabian@affolter-engineering.ch
   licenses:
-    - BSD
-  categories:
-    - Unspecified
+    - BSD-3-Clause
   vulnerable: true
-- repo: amazon_2
+- repo: alpine_3_18
+  subrepo: main
   srcname: p11-kit
-  visiblename: p11-kit
-  version: 0.23.5
-  origversion: 0.23.5-3.amzn2.0.2
-  status: legacy
-  summary: Library for loading and sharing PKCS#11 modules
+  binname: p11-kit-dev
+  visiblename: p11-kit-dev
+  version: 0.24.1
+  origversion: 0.24.1-r2
+  status: outdated
+  summary: Library for loading and sharing PKCS#11 modules (development files)
+  maintainers:
+    - fabian@affolter-engineering.ch
   licenses:
-    - BSD
-  categories:
-    - Unspecified
+    - BSD-3-Clause
   vulnerable: true
-- repo: amazon_2
+- repo: alpine_3_18
+  subrepo: main
   srcname: p11-kit
-  visiblename: p11-kit
-  version: 0.23.5
-  origversion: 0.23.5-3.amzn2
-  status: legacy
-  summary: Library for loading and sharing PKCS#11 modules
+  binname: p11-kit-doc
+  visiblename: p11-kit-doc
+  version: 0.24.1
+  origversion: 0.24.1-r2
+  status: outdated
+  summary: Library for loading and sharing PKCS#11 modules (documentation)
+  maintainers:
+    - fabian@affolter-engineering.ch
   licenses:
-    - BSD
-  categories:
-    - Unspecified
+    - BSD-3-Clause
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: p11-kit
+  binname: p11-kit-server
+  visiblename: p11-kit-server
+  version: 0.24.1
+  origversion: 0.24.1-r2
+  status: outdated
+  summary: Server and client commands for p11-kit
+  maintainers:
+    - fabian@affolter-engineering.ch
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: p11-kit
+  binname: p11-kit-trust
+  visiblename: p11-kit-trust
+  version: 0.24.1
+  origversion: 0.24.1-r2
+  status: outdated
+  summary: System trust module from p11-kit
+  maintainers:
+    - fabian@affolter-engineering.ch
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: p11-kit
+  binname: p11-kit
+  visiblename: p11-kit
+  version: 0.25.3
+  origversion: 0.25.3-r0
+  status: outdated
+  summary: Library for loading and sharing PKCS#11 modules
+  maintainers:
+    - fabian@affolter-engineering.ch
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: p11-kit
+  binname: p11-kit-dev
+  visiblename: p11-kit-dev
+  version: 0.25.3
+  origversion: 0.25.3-r0
+  status: outdated
+  summary: Library for loading and sharing PKCS#11 modules (development files)
+  maintainers:
+    - fabian@affolter-engineering.ch
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: p11-kit
+  binname: p11-kit-doc
+  visiblename: p11-kit-doc
+  version: 0.25.3
+  origversion: 0.25.3-r0
+  status: outdated
+  summary: Library for loading and sharing PKCS#11 modules (documentation)
+  maintainers:
+    - fabian@affolter-engineering.ch
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: p11-kit
+  binname: p11-kit-server
+  visiblename: p11-kit-server
+  version: 0.25.3
+  origversion: 0.25.3-r0
+  status: outdated
+  summary: Server and client commands for p11-kit
+  maintainers:
+    - fabian@affolter-engineering.ch
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: p11-kit
+  binname: p11-kit-trust
+  visiblename: p11-kit-trust
+  version: 0.25.3
+  origversion: 0.25.3-r0
+  status: outdated
+  summary: System trust module from p11-kit
+  maintainers:
+    - fabian@affolter-engineering.ch
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: p11-kit
+  binname: p11-kit
+  visiblename: p11-kit
+  version: 0.25.3
+  origversion: 0.25.3-r0
+  status: outdated
+  summary: Library for loading and sharing PKCS#11 modules
+  maintainers:
+    - fabian@affolter-engineering.ch
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: p11-kit
+  binname: p11-kit-dev
+  visiblename: p11-kit-dev
+  version: 0.25.3
+  origversion: 0.25.3-r0
+  status: outdated
+  summary: Library for loading and sharing PKCS#11 modules (development files)
+  maintainers:
+    - fabian@affolter-engineering.ch
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: p11-kit
+  binname: p11-kit-doc
+  visiblename: p11-kit-doc
+  version: 0.25.3
+  origversion: 0.25.3-r0
+  status: outdated
+  summary: Library for loading and sharing PKCS#11 modules (documentation)
+  maintainers:
+    - fabian@affolter-engineering.ch
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: p11-kit
+  binname: p11-kit-server
+  visiblename: p11-kit-server
+  version: 0.25.3
+  origversion: 0.25.3-r0
+  status: outdated
+  summary: Server and client commands for p11-kit
+  maintainers:
+    - fabian@affolter-engineering.ch
+  licenses:
+    - BSD-3-Clause
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: p11-kit
+  binname: p11-kit-trust
+  visiblename: p11-kit-trust
+  version: 0.25.3
+  origversion: 0.25.3-r0
+  status: outdated
+  summary: System trust module from p11-kit
+  maintainers:
+    - fabian@affolter-engineering.ch
+  licenses:
+    - BSD-3-Clause
   vulnerable: true
 - repo: aosc
   srcname: runtime-optenv32/p11-kit+32
@@ -2918,15 +2928,6 @@
   maintainers:
     - pkg-gnutls-maint@lists.alioth.debian.org
     - ametzler@debian.org
-  vulnerable: true
-- repo: haikuports_master
-  srcname: app-crypt/p11-kit
-  visiblename: app-crypt/p11-kit
-  version: 0.25.5
-  origversion: null
-  status: outdated
-  categories:
-    - app-crypt
   vulnerable: true
 - repo: apertis_v2025
   subrepo: v2025/target
@@ -3276,15 +3277,6 @@
   categories:
     - libs
   vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: p11_kit
-  binname: p11_kit
-  visiblename: p11_kit
-  version: 0.20.1
-  origversion: null
-  status: legacy
-  vulnerable: true
 - repo: deepin_25
   subrepo: main
   srcname: p11-kit
@@ -3458,6 +3450,26 @@
     - Unspecified
   vulnerable: true
 - repo: fedora_40
+  subrepo: updates
+  srcname: p11-kit
+  binnames:
+    - p11-kit
+    - p11-kit-devel
+    - p11-kit-trust
+    - p11-kit-server
+    - p11-kit-debuginfo
+    - p11-kit-debugsource
+  visiblename: p11-kit
+  version: 0.25.5
+  origversion: 0.25.5-1.fc40
+  status: outdated
+  summary: Library for loading and sharing PKCS#11 modules
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_40
   subrepo: release
   srcname: p11-kit
   binnames:
@@ -3477,7 +3489,23 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: fedora_40
+- repo: fedora_41
+  subrepo: release
+  srcname: mingw-p11-kit
+  binnames:
+    - mingw32-p11-kit
+    - mingw64-p11-kit
+  visiblename: mingw-p11-kit
+  version: 0.23.16.1
+  origversion: 0.23.16.1-14.fc40
+  status: outdated
+  summary: MinGW Library for loading and sharing PKCS#11 modules
+  licenses:
+    - BSD
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_41
   subrepo: updates
   srcname: p11-kit
   binnames:
@@ -3485,11 +3513,9 @@
     - p11-kit-devel
     - p11-kit-trust
     - p11-kit-server
-    - p11-kit-debuginfo
-    - p11-kit-debugsource
   visiblename: p11-kit
   version: 0.25.5
-  origversion: 0.25.5-1.fc40
+  origversion: 0.25.5-4.fc41
   status: outdated
   summary: Library for loading and sharing PKCS#11 modules
   licenses:
@@ -3515,37 +3541,20 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: fedora_41
-  subrepo: updates
+- repo: ibmi
   srcname: p11-kit
   binnames:
     - p11-kit
-    - p11-kit-devel
+    - libp11-kit0
     - p11-kit-trust
-    - p11-kit-server
+    - p11-kit-devel
   visiblename: p11-kit
   version: 0.25.5
-  origversion: 0.25.5-4.fc41
+  origversion: 0.25.5-1
   status: outdated
-  summary: Library for loading and sharing PKCS#11 modules
+  summary: p11-kit
   licenses:
     - BSD-3-Clause
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_41
-  subrepo: release
-  srcname: mingw-p11-kit
-  binnames:
-    - mingw32-p11-kit
-    - mingw64-p11-kit
-  visiblename: mingw-p11-kit
-  version: 0.23.16.1
-  origversion: 0.23.16.1-14.fc40
-  status: outdated
-  summary: MinGW Library for loading and sharing PKCS#11 modules
-  licenses:
-    - BSD
   categories:
     - Unspecified
   vulnerable: true
@@ -3590,24 +3599,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: openkylin_2_0
-  subrepo: nile-proposed/main
-  srcname: p11-kit
-  binnames:
-    - libp11-kit-dev
-    - libp11-kit0
-    - p11-kit
-    - p11-kit-modules
-    - p11-kit-doc
-  visiblename: p11-kit
-  version: 0.25.3
-  origversion: 0.25.3-ok1
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - libs
-  vulnerable: true
 - repo: freebsd
   srcname: security/linux-c7-p11-kit
   binname: linux-c7-p11-kit
@@ -3631,22 +3622,14 @@
   licenses:
     - BSD License
   vulnerable: true
-- repo: ibmi
-  srcname: p11-kit
-  binnames:
-    - p11-kit-devel
-    - p11-kit-trust
-    - libp11-kit0
-    - p11-kit
-  visiblename: p11-kit
+- repo: haikuports_master
+  srcname: app-crypt/p11-kit
+  visiblename: app-crypt/p11-kit
   version: 0.25.5
-  origversion: 0.25.5-1
+  origversion: null
   status: outdated
-  summary: p11-kit
-  licenses:
-    - BSD-3-Clause
   categories:
-    - Unspecified
+    - app-crypt
   vulnerable: true
 - repo: liguros_stable
   srcname: app-crypt/p11-kit
@@ -3972,6 +3955,24 @@
   categories:
     - libs
   vulnerable: true
+- repo: openkylin_2_0
+  subrepo: nile-proposed/main
+  srcname: p11-kit
+  binnames:
+    - libp11-kit-dev
+    - libp11-kit0
+    - p11-kit
+    - p11-kit-modules
+    - p11-kit-doc
+  visiblename: p11-kit
+  version: 0.25.3
+  origversion: 0.25.3-ok1
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - libs
+  vulnerable: true
 - repo: openkylin_3_0
   subrepo: huanghe/main
   srcname: p11-kit
@@ -4094,7 +4095,7 @@
     - misc
   vulnerable: true
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: p11-kit
   binnames:
     - libp11-kit-dev
@@ -4113,7 +4114,7 @@
     - misc
   vulnerable: true
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: p11-kit
   binnames:
     - libp11-kit-dev
@@ -4130,6 +4131,15 @@
     - ametzler@debian.org
   categories:
     - misc
+  vulnerable: true
+- repo: ptxdist
+  srcname: p11-kit
+  visiblename: p11-kit
+  version: 0.25.5
+  origversion: null
+  status: outdated
+  licenses:
+    - BSD-3-Clause
   vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium/main
@@ -4264,26 +4274,6 @@
     - System/Libraries
   vulnerable: true
 - repo: slackware_15_0
-  subrepo: slackware
-  binname: p11-kit
-  visiblename: p11-kit
-  version: 0.24.1
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
-- repo: slackware64_15_0
-  subrepo: slackware64
-  binname: p11-kit
-  visiblename: p11-kit
-  version: 0.24.1
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
-- repo: slackwarearm_15_0
   subrepo: slackware
   binname: p11-kit
   visiblename: p11-kit
@@ -4499,24 +4489,6 @@
     - libs
   vulnerable: true
 - repo: ubuntu_20_04
-  subrepo: focal-updates/main
-  srcname: p11-kit
-  binnames:
-    - libp11-kit-dev
-    - libp11-kit0
-    - p11-kit
-    - p11-kit-modules
-  visiblename: p11-kit
-  version: 0.23.20
-  origversion: 0.23.20-1ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - ametzler@debian.org
-  categories:
-    - libs
-  vulnerable: true
-- repo: ubuntu_20_04
   subrepo: focal/main
   srcname: p11-kit
   binnames:
@@ -4534,18 +4506,17 @@
   categories:
     - libs
   vulnerable: true
-- repo: ubuntu_22_04
-  subrepo: jammy-updates/main
+- repo: ubuntu_20_04
+  subrepo: focal-updates/main
   srcname: p11-kit
   binnames:
     - libp11-kit-dev
     - libp11-kit0
     - p11-kit
     - p11-kit-modules
-    - p11-kit-doc
   visiblename: p11-kit
-  version: 0.24.0
-  origversion: 0.24.0-6ubuntu0.1
+  version: 0.23.20
+  origversion: 0.23.20-1ubuntu0.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -4565,6 +4536,25 @@
   visiblename: p11-kit
   version: 0.24.0
   origversion: 0.24.0-6build1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - ametzler@debian.org
+  categories:
+    - libs
+  vulnerable: true
+- repo: ubuntu_22_04
+  subrepo: jammy-updates/main
+  srcname: p11-kit
+  binnames:
+    - libp11-kit-dev
+    - libp11-kit0
+    - p11-kit
+    - p11-kit-modules
+    - p11-kit-doc
+  visiblename: p11-kit
+  version: 0.24.0
+  origversion: 0.24.0-6ubuntu0.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -4647,6 +4637,16 @@
     - ametzler@debian.org
   categories:
     - libs
+  vulnerable: true
+- repo: xrepo
+  srcname: p11-kit
+  visiblename: p11-kit
+  version: 0.25.5
+  origversion: null
+  status: legacy
+  summary: Provides a way to load and enumerate PKCS#11 modules.
+  licenses:
+    - BSD-3-Clause
   vulnerable: true
 - repo: xrepo
   srcname: p11-kit
