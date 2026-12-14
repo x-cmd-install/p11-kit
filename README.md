@@ -14,11 +14,11 @@ x install p11-kit
 
 ## Code insight
 
-Total: **85,920** lines of code across **303** files in the top 5 languages.
+Total: **85,943** lines of code across **303** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 69,108 | 10,823 | 14,923 | 184 |
+| C | 69,131 | 10,824 | 14,927 | 184 |
 | CHeader | 8,597 | 2,832 | 1,949 | 72 |
 | Sh | 2,351 | 156 | 416 | 26 |
 | Xml | 2,088 | 0 | 243 | 11 |
@@ -33,27 +33,27 @@ Total: **85,920** lines of code across **303** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.26.6` (2026-11-12)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-14
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 209 · **Forks**: 121 · **Open issues**: 247 · **Contributors**: 96
+- **Stars**: 209 · **Forks**: 122 · **Open issues**: 247 · **Contributors**: 97
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 497 · **Open PRs**: 13 · **Closed issues**: 189 · **Open issues**: 58 · **Commits**: 1584
+- **Releases**: 42 · **Merged PRs**: 498 · **Open PRs**: 13 · **Closed issues**: 189 · **Open issues**: 58 · **Commits**: 1585
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 3 | 4 | 1 | 0 | 1 |
-| last60d | 2026-10-14 | 1 | 13 | 5 | 2 | 1 | 14 |
-| 90d | 2026-09-14 | 1 | 17 | 6 | 2 | 1 | 22 |
-| last180d | 2026-06-16 | 4 | 27 | 7 | 6 | 1 | 42 |
-| 360d | 2025-12-18 | 7 | 52 | 8 | 9 | 3 | 74 |
-| last720d | 2024-12-23 | 12 | 86 | 9 | 26 | 12 | 120 |
+| 30d | 2026-11-14 | 0 | 3 | 4 | 1 | 0 | 2 |
+| last60d | 2026-10-15 | 1 | 14 | 5 | 2 | 1 | 15 |
+| 90d | 2026-09-15 | 1 | 18 | 6 | 2 | 1 | 23 |
+| last180d | 2026-06-17 | 4 | 28 | 7 | 6 | 1 | 43 |
+| 360d | 2025-12-19 | 7 | 53 | 8 | 9 | 3 | 75 |
+| last720d | 2024-12-24 | 12 | 87 | 9 | 26 | 12 | 121 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for p11-kit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:12:31Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:55:06Z._
