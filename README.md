@@ -33,27 +33,27 @@ Total: **86,013** lines of code across **303** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.26.6` (2026-11-12)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-21
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 210 · **Forks**: 124 · **Open issues**: 247 · **Contributors**: 97
+- **Stars**: 210 · **Forks**: 125 · **Open issues**: 247 · **Contributors**: 97
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 499 · **Open PRs**: 19 · **Closed issues**: 189 · **Open issues**: 58 · **Commits**: 1587
+- **Releases**: 42 · **Merged PRs**: 500 · **Open PRs**: 19 · **Closed issues**: 189 · **Open issues**: 58 · **Commits**: 1588
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 2 | 9 | 1 | 0 | 2 |
-| last60d | 2026-10-21 | 1 | 12 | 11 | 2 | 1 | 17 |
-| 90d | 2026-09-21 | 1 | 17 | 12 | 2 | 1 | 22 |
-| last180d | 2026-06-23 | 4 | 29 | 13 | 6 | 1 | 45 |
-| 360d | 2025-12-25 | 7 | 54 | 14 | 9 | 3 | 77 |
-| last720d | 2024-12-30 | 12 | 88 | 15 | 26 | 12 | 123 |
+| 30d | 2026-11-21 | 0 | 2 | 9 | 1 | 0 | 3 |
+| last60d | 2026-10-22 | 1 | 13 | 11 | 2 | 1 | 18 |
+| 90d | 2026-09-22 | 1 | 18 | 12 | 2 | 1 | 23 |
+| last180d | 2026-06-24 | 4 | 30 | 13 | 6 | 1 | 46 |
+| 360d | 2025-12-26 | 7 | 55 | 14 | 9 | 3 | 78 |
+| last720d | 2024-12-31 | 12 | 88 | 15 | 26 | 12 | 124 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for p11-kit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:44:56Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:15:31Z._
