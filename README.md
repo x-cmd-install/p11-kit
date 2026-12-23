@@ -14,15 +14,15 @@ x install p11-kit
 
 ## Code insight
 
-Total: **86,013** lines of code across **303** files in the top 5 languages.
+Total: **86,118** lines of code across **305** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 69,201 | 10,830 | 14,946 | 184 |
+| C | 69,220 | 10,830 | 14,950 | 184 |
 | CHeader | 8,597 | 2,832 | 1,949 | 72 |
-| Sh | 2,351 | 156 | 416 | 26 |
-| Xml | 2,088 | 0 | 243 | 11 |
-| Meson | 1,446 | 46 | 229 | 10 |
+| Sh | 2,421 | 167 | 435 | 28 |
+| Xml | 2,096 | 0 | 243 | 11 |
+| Meson | 1,450 | 46 | 230 | 10 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **86,013** lines of code across **303** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.26.6` (2026-11-12)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 211 · **Forks**: 126 · **Open issues**: 247 · **Contributors**: 97
+- **Stars**: 211 · **Forks**: 126 · **Open issues**: 248 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 500 · **Open PRs**: 20 · **Closed issues**: 189 · **Open issues**: 58 · **Commits**: 1588
+- **Releases**: 42 · **Merged PRs**: 501 · **Open PRs**: 20 · **Closed issues**: 191 · **Open issues**: 57 · **Commits**: 1594
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 2 | 10 | 1 | 0 | 3 |
-| last60d | 2026-10-23 | 1 | 13 | 12 | 2 | 1 | 18 |
-| 90d | 2026-09-23 | 1 | 18 | 13 | 2 | 1 | 23 |
-| last180d | 2026-06-25 | 4 | 30 | 14 | 6 | 1 | 46 |
-| 360d | 2025-12-27 | 7 | 55 | 15 | 9 | 3 | 78 |
-| last720d | 2025-01-01 | 12 | 88 | 16 | 26 | 12 | 124 |
+| 30d | 2026-11-23 | 0 | 3 | 10 | 1 | 1 | 9 |
+| last60d | 2026-10-24 | 1 | 14 | 12 | 2 | 2 | 24 |
+| 90d | 2026-09-24 | 1 | 19 | 13 | 2 | 2 | 29 |
+| last180d | 2026-06-26 | 4 | 31 | 14 | 6 | 2 | 52 |
+| 360d | 2025-12-28 | 7 | 56 | 15 | 10 | 3 | 84 |
+| last720d | 2025-01-02 | 12 | 89 | 16 | 28 | 11 | 130 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for p11-kit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:32:41Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:50:38Z._
