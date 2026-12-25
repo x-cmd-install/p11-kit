@@ -48,12 +48,12 @@ Total: **86,118** lines of code across **305** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 3 | 11 | 1 | 1 | 9 |
-| last60d | 2026-10-25 | 1 | 14 | 13 | 2 | 1 | 24 |
-| 90d | 2026-09-25 | 1 | 18 | 14 | 2 | 2 | 29 |
-| last180d | 2026-06-27 | 4 | 31 | 15 | 6 | 2 | 52 |
-| 360d | 2025-12-29 | 7 | 56 | 16 | 10 | 3 | 84 |
-| last720d | 2025-01-03 | 12 | 89 | 17 | 28 | 11 | 130 |
+| 30d | 2026-11-25 | 0 | 3 | 11 | 1 | 1 | 9 |
+| last60d | 2026-10-26 | 1 | 14 | 13 | 2 | 1 | 24 |
+| 90d | 2026-09-26 | 1 | 18 | 14 | 2 | 2 | 29 |
+| last180d | 2026-06-28 | 4 | 31 | 15 | 6 | 2 | 52 |
+| 360d | 2025-12-30 | 7 | 56 | 16 | 10 | 3 | 84 |
+| last720d | 2025-01-04 | 12 | 89 | 17 | 28 | 11 | 130 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for p11-kit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:53:08Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:43:24Z._
