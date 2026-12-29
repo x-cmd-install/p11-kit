@@ -38,22 +38,22 @@ x install p11-kit
 
 ## 流行度
 
-- **Star**: 211 · **Fork**: 128 · **开放 issue**: 248 · **贡献者**: 99
+- **Star**: 211 · **Fork**: 129 · **开放 issue**: 248 · **贡献者**: 99
 
 ## 累计统计
 
-- **发布数**: 42 · **已合并 PR**: 501 · **开放 PR**: 23 · **已关闭 issue**: 191 · **开放 issue**: 57 · **提交数**: 1594
+- **发布数**: 42 · **已合并 PR**: 501 · **开放 PR**: 24 · **已关闭 issue**: 191 · **开放 issue**: 57 · **提交数**: 1594
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 3 | 13 | 0 | 1 | 8 |
-| last60d | 2026-10-29 | 1 | 12 | 14 | 2 | 1 | 21 |
-| 90d | 2026-09-29 | 1 | 18 | 16 | 2 | 2 | 29 |
-| last180d | 2026-07-01 | 4 | 31 | 17 | 5 | 2 | 50 |
-| 360d | 2026-01-02 | 7 | 56 | 18 | 10 | 3 | 83 |
-| last720d | 2025-01-07 | 12 | 89 | 19 | 28 | 11 | 129 |
+| 30d | 2026-11-29 | 0 | 3 | 14 | 0 | 1 | 8 |
+| last60d | 2026-10-30 | 1 | 12 | 15 | 2 | 1 | 21 |
+| 90d | 2026-09-30 | 1 | 18 | 17 | 2 | 2 | 29 |
+| last180d | 2026-07-02 | 4 | 30 | 18 | 5 | 2 | 50 |
+| 360d | 2026-01-03 | 7 | 55 | 19 | 10 | 3 | 83 |
+| last720d | 2025-01-08 | 12 | 89 | 20 | 28 | 11 | 129 |
 
 ## Release 资产
 
@@ -61,6 +61,25 @@ x install p11-kit
 |------|-----:|----------|
 | [p11-kit-0.26.6.tar.xz](https://github.com/p11-glue/p11-kit/releases/download/0.26.6/p11-kit-0.26.6.tar.xz) | 1.1 MiB | `other` |
 | [p11-kit-0.26.6.tar.xz.sig](https://github.com/p11-glue/p11-kit/releases/download/0.26.6/p11-kit-0.26.6.tar.xz.sig) | 119 B | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/p11-kit) 上共有 **340** 个发行版报告此项目。**88** 个 ✅ 已是最新上游版本，**193** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.26.6` | ✅ latest |
+| Debian 14 | `0.26.6` | ✅ latest |
+| Debian 13 | `0.25.5` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.26.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.25.3` | ⚠️ outdated |
+| Arch | `0.26.6` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `0.26.6` | ✅ latest |
+| Nix unstable | `0.26.5` | ⚠️ outdated |
+| Void | `0.26.6` | ✅ latest |
+| Alpine edge | `0.26.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.26.5` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -71,4 +90,4 @@ p11-kit 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T05:57:58Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T06:56:01Z._
