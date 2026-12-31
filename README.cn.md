@@ -48,12 +48,12 @@ x install p11-kit
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 3 | 16 | 0 | 1 | 8 |
-| last60d | 2026-10-31 | 1 | 12 | 17 | 2 | 1 | 21 |
-| 90d | 2026-10-01 | 1 | 18 | 19 | 2 | 2 | 29 |
-| last180d | 2026-07-03 | 4 | 30 | 20 | 5 | 2 | 50 |
-| 360d | 2026-01-04 | 7 | 55 | 21 | 10 | 3 | 83 |
-| last720d | 2025-01-09 | 12 | 89 | 22 | 28 | 11 | 129 |
+| 30d | 2026-12-01 | 0 | 3 | 16 | 0 | 1 | 8 |
+| last60d | 2026-11-01 | 1 | 12 | 17 | 2 | 1 | 21 |
+| 90d | 2026-10-02 | 1 | 18 | 19 | 2 | 2 | 29 |
+| last180d | 2026-07-04 | 4 | 30 | 20 | 5 | 2 | 50 |
+| 360d | 2026-01-05 | 7 | 55 | 21 | 10 | 3 | 83 |
+| last720d | 2025-01-10 | 12 | 89 | 22 | 28 | 11 | 129 |
 
 ## Release 资产
 
@@ -61,6 +61,25 @@ x install p11-kit
 |------|-----:|----------|
 | [p11-kit-0.26.6.tar.xz](https://github.com/p11-glue/p11-kit/releases/download/0.26.6/p11-kit-0.26.6.tar.xz) | 1.1 MiB | `other` |
 | [p11-kit-0.26.6.tar.xz.sig](https://github.com/p11-glue/p11-kit/releases/download/0.26.6/p11-kit-0.26.6.tar.xz.sig) | 119 B | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/p11-kit) 上共有 **340** 个发行版报告此项目。**88** 个 ✅ 已是最新上游版本，**193** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.26.6` | ✅ latest |
+| Debian 14 | `0.26.6` | ✅ latest |
+| Debian 13 | `0.25.5` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.26.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.25.3` | ⚠️ outdated |
+| Arch | `0.26.6` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `0.26.6` | ✅ latest |
+| Nix unstable | `0.26.5` | ⚠️ outdated |
+| Void | `0.26.6` | ✅ latest |
+| Alpine edge | `0.26.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.26.5` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -71,4 +90,4 @@ p11-kit 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T05:59:02Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:00:39Z._
